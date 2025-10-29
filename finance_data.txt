@@ -1,2 +1,3 @@
-10000 0
-Income foods 10000 2025-10-29
+salary 100 came
+income 18000 salary
+expense 2800 food spends
